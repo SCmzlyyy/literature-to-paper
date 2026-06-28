@@ -1,0 +1,40 @@
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+*.bak
+
+# Claude Code
+.claude/memories/
+.claude/plans/
+.claude/settings.local.json
+
+# Pipeline working directories (user data)
+pipeline/
+output/
+temp/
+
+# Build/output
+build/
+dist/
+*.egg-info/
+
+# Environment
+.env
+.env.local
+venv/
+.venv/
+
+# Logs
+*.log
+
+# IDE
+.vscode/settings.json
+.idea/
+*.iml
+
+# PDF and docx source files (too large for git)
+*.pdf
+*.docx
